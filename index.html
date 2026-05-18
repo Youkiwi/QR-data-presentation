@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2>📊 QR Data Presentation</h2>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#overview" class="nav-item active" data-section="overview">
+                <span class="nav-icon">📈</span>
+                <span class="nav-text">Overview</span>
+            </a>
+            <a href="#analytics" class="nav-item" data-section="analytics">
+                <span class="nav-icon">📉</span>
+                <span class="nav-text">Analytics</span>
+            </a>
+            <a href="https://forms.office.com/r/VizBAmW90j" target="_blank" class="nav-item external-link">
+                <span class="nav-icon">📝</span>
+                <span class="nav-text">Survey</span>
+            </a>
+            <a href="#settings" class="nav-item" data-section="settings">
+                <span class="nav-icon">⚙️</span>
+                <span class="nav-text">Settings</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Mobile Menu Toggle -->
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <!-- Overview Section -->
+        <section id="overview" class="content-section active">
+            <h1 class="page-title">Overview</h1>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+                <div class="stat-card fade-in">
+                    <div class="stat-icon green">📊</div>
+                    <div class="stat-info">
+                        <h3>Average Delta</h3>
+                        <p class="stat-value" data-target="0.36">0</p>
+                    </div>
+                </div>
+                <div class="stat-card fade-in">
+                    <div class="stat-icon orange">👥</div>
+                    <div class="stat-info">
+                        <h3>Respondents</h3>
+                        <p class="stat-value" data-target="82">0</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts -->
+            <div class="charts-grid">
+                <div class="chart-card fade-in">
+                    <h3>Response Distribution</h3>
+                    <canvas id="userChart"></canvas>
+                </div>
+                <div class="chart-card fade-in">
+                    <h3>Games You Have Signed Up as Participant</h3>
+                    <canvas id="participantChart"></canvas>
+                </div>
+                <div class="chart-card fade-in">
+                    <h3>Games You Have Signed Up as Sub</h3>
+                    <canvas id="subChart"></canvas>
+                </div>
+                <div class="chart-card fade-in">
+                    <h3>Games You Are Planning to Watch</h3>
+                    <canvas id="watchChart"></canvas>
+                </div>
+                <div class="chart-card fade-in">
+                    <h3>Training vs Average Hours Spent on Sports</h3>
+                    <canvas id="scatterChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Analytics Section -->
+        <section id="analytics" class="content-section">
+            <h1 class="page-title">Analytics</h1>
+
+            <!-- Option Boxes -->
+            <div class="option-grid">
+                <div class="option-box" data-option="1" style="--box-color: #4f46e5;">
+                    <span class="option-label">playing & high devotion</span>
+                </div>
+                <div class="option-box" data-option="2" style="--box-color: #10b981;">
+                    <span class="option-label">playing & medium devotion</span>
+                </div>
+                <div class="option-box" data-option="3" style="--box-color: #f59e0b;">
+                    <span class="option-label">playing & low devotion</span>
+                </div>
+                <div class="option-box" data-option="4" style="--box-color: #ef4444;">
+                    <span class="option-label">watching but not playing</span>
+                </div>
+                <div class="option-box" data-option="5" style="--box-color: #8b5cf6;">
+                    <span class="option-label">no direct participation</span>
+                </div>
+            </div>
+
+            <!-- Detail Display Area -->
+            <div class="detail-card" id="analyticsDetail" style="display: none;">
+                <h2 class="detail-title" id="detailTitle"></h2>
+
+                <!-- Results Table -->
+                <div class="results-table-container">
+                    <table class="results-table">
+                        <thead>
+                            <tr>
+                                <th>Factors</th>
+                                <th>Vigor</th>
+                                <th>Dedication</th>
+                                <th>Absorption</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Delta</td>
+                                <td id="tableVigorDelta">0</td>
+                                <td id="tableDedicationDelta">0</td>
+                                <td id="tableAbsorptionDelta">0</td>
+                            </tr>
+                            <tr>
+                                <td>P value</td>
+                                <td id="tableVigorP">0</td>
+                                <td id="tableDedicationP">0</td>
+                                <td id="tableAbsorptionP">0</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Settings Section -->
+        <section id="settings" class="content-section">
+            <h1 class="page-title">Settings</h1>
+            <div class="settings-card fade-in">
+                <h3>Appearance</h3>
+                <div class="setting-item">
+                    <label>Theme</label>
+                    <div class="theme-toggle">
+                        <button class="theme-btn active" data-theme="light">☀️ Light</button>
+                        <button class="theme-btn" data-theme="dark">🌙 Dark</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
