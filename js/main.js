@@ -352,21 +352,21 @@ function animateValue(element) {
 const analyticsData = {
     '1': {
         title: 'Playing & High Devotion',
-        vigor: { delta: 0.57, pValue: 0.0084 },
-        dedication: { delta: 0.65, pValue: 0.0003 },
-        absorption: { delta: 0.48, pValue: 0.0009 }
+        vigor: { delta: 0.48, pValue: 0.0612 },
+        dedication: { delta: 0.52, pValue: 0.0248 },
+        absorption: { delta: 0.52, pValue: 0.0426 }
     },
     '2': {
         title: 'Playing & Medium Devotion',
-        vigor: { delta: 0.53, pValue: 0.0084 },
-        dedication: { delta: 0.47, pValue: 0.0003 },
-        absorption: { delta: 0.42, pValue: 0.0009 }
+        vigor: { delta: 0.37, pValue: 0.0419 },
+        dedication: { delta: 0.42, pValue: 0.0419 },
+        absorption: { delta: 0.37, pValue: 0.0305 }
     },
     '3': {
         title: 'Playing & Low Devotion',
-        vigor: { delta: 0.39, pValue: 0.0084 },
-        dedication: { delta: 0.44, pValue: 0.0003 },
-        absorption: { delta: 0.33, pValue: 0.0009 }
+        vigor: { delta: 0.28, pValue: 0.056 },
+        dedication: { delta: 0.33, pValue: 0.0293 },
+        absorption: { delta: 0.28, pValue: 0.0962 }
     },
     '4': {
         title: 'Watching but Not Playing',
